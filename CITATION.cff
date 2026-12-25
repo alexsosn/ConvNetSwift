@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using this metadata."
+type: software
+title: "ConvNetSwift: a Swift port of ConvNetJS"
+abstract: "A Swift port of ConvNetJS, Andrej Karpathy's library for training neural networks. Work in progress."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+repository-code: "https://github.com/alexsosn/ConvNetSwift"
+license: MIT
+keywords:
+  - "neural networks"
+  - "Swift"
+references:
+  - type: software
+    title: "ConvNetJS"
+    authors:
+      - family-names: Karpathy
+        given-names: Andrej
+    url: "https://cs.stanford.edu/people/karpathy/convnetjs/"
